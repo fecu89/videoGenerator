@@ -49,12 +49,12 @@
     "target_beat_min_seconds": 3.0,
     "target_beat_max_seconds": 6.0,
     "text_policy": "subtitles",
-    "subtitle_languages": "en,ja,zh,es",
+    "subtitle_languages": "",
     "localized_delivery": "video_and_audio"
   },
   "render": {
-    "final_width": 1920,
-    "final_height": 1080,
+    "final_width": 1080,
+    "final_height": 1920,
     "final_fps": 30,
     "x264_preset": "medium",
     "x264_crf": 18
@@ -67,7 +67,7 @@
     "duration_tolerance_seconds": 0.05
   },
   "music": {
-    "file": "Orbital Drift.mp3",
+    "file": "Traffic Flow.mp3",
     "gain_db": -6.5,
     "duck_db": -11.0,
     "fade_seconds": 1.0,
