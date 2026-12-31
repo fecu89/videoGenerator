@@ -48,7 +48,7 @@
     "camera_transition_seconds": 0.4,
     "target_beat_min_seconds": 3.0,
     "target_beat_max_seconds": 6.0,
-    "text_policy": "subtitles",
+    "text_policy": "legacy",
     "subtitle_languages": "",
     "localized_delivery": "video_and_audio"
   },
@@ -67,7 +67,7 @@
     "duration_tolerance_seconds": 0.05
   },
   "music": {
-    "file": "Traffic Flow.mp3",
+    "file": "Defying Gravity - Density & Time.mp3",
     "gain_db": -6.5,
     "duck_db": -11.0,
     "fade_seconds": 1.0,
